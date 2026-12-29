@@ -29,8 +29,8 @@ And this is what comes out:
 ## Quick start
 
 ```bash
-git clone https://github.com/beriltatli/datasheet-okuyucu.git
-cd datasheet-okuyucu
+git clone https://github.com/beriltatli/datasheet-reader.git
+cd datasheet-reader
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m datasheet_okuyucu --lang en
