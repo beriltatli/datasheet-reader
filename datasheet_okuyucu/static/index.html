@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datasheet Okuyucu</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1 data-t="title"></h1>
+    <p data-t="intro"></p>
+  </div>
+  <div class="langs" role="group" data-label="language" id="langs"></div>
+</header>
+
+<label class="drop" id="drop">
+  <input type="file" id="input" accept="application/pdf,.pdf" multiple>
+  <span data-t="drop"></span>
+  <b data-t="browse"></b>
+</label>
+
+<main id="main" hidden>
+  <nav data-label="files" id="files"></nav>
+  <section>
+    <div id="warnings" role="status"></div>
+    <div id="view">
+      <div class="bar">
+        <div class="tabs" role="tablist" id="tabs"></div>
+        <div class="export">
+          <button id="xlsx" data-t="download_excel"></button>
+          <button id="csv" data-t="download_csv"></button>
+        </div>
+      </div>
+      <div class="filters">
+        <input type="search" id="search" data-placeholder="search" data-label="search">
+        <select id="section" data-label="section"></select>
+      </div>
+      <div class="scroll"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+      <p class="check" data-t="check"></p>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

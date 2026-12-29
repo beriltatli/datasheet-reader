@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Datasheet Okuyucu (web)", "type": "debugpy", "request": "launch", "module": "datasheet_okuyucu", "justMyCode": true },
+    { "name": "pdfler klasörünü çevir (Excel)", "type": "debugpy", "request": "launch", "module": "datasheet_okuyucu", "args": ["pdfler", "--lang", "${input:lang}"] }
+  ],
+  "inputs": [
+    { "id": "lang", "type": "pickString", "description": "Dil / Language / भाषा", "options": ["tr", "en", "hi"], "default": "tr" }
+  ]
+}
